@@ -1,0 +1,24 @@
+ score = 0  gradeLetter = F
+ F
+not passed
+ჩაჭრილი
+
+score = 50 gradeLetter = F
+F
+not passed
+ჩაჭრილი
+
+score = 51 gradeLetter = E
+E
+passed
+დაბალი
+
+score = 91 gradeLetter = A
+A
+passed
+ფრიადი
+
+score = 100 gradeLetter = A
+A
+passed
+ფრიადი
