@@ -22,3 +22,5 @@ score = 100 gradeLetter = A
 A
 passed
 ფრიადი
+
+score = 90 gradeLetter = B
